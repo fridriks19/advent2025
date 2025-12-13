@@ -6,7 +6,7 @@ using namespace std;
 int main(){
     string inputText;
     long long total = 0;
-
+    
     ifstream readFile("input.txt");
 
     while(getline(readFile,inputText)){
